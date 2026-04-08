@@ -117,7 +117,7 @@ const ApiPractice = () => {
             <th>ID</th>
             <th>Title</th>
             <th>Body</th>
-            <th>Actions</th>
+            <th>Action</th>
           </tr>
         </thead>
         <tbody>
